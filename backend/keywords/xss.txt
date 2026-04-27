@@ -1,0 +1,11 @@
+<script>
+javascript:
+onerror=
+onload=
+alert(
+document.cookie
+<iframe>
+<img src=
+xss
+document.write
+window.location

@@ -1,0 +1,13 @@
+exploit
+payload
+backdoor
+ransomware
+ddos
+botnet
+rootkit
+pwn
+shellcode
+reverse shell
+zero day
+0day
+privilege escalation

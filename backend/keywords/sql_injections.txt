@@ -1,0 +1,13 @@
+union select
+1=1
+truncate table
+delete from
+drop database
+xp_cmdshell
+information_schema
+waitfor delay
+--
+/*
+*/
+exec(
+sys.tables

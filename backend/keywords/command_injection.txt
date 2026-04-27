@@ -1,0 +1,13 @@
+rm -rf
+/bin/bash
+/bin/sh
+/etc/passwd
+/etc/shadow
+system(
+chmod 777
+wget
+curl
+../
+..\
+cmd.exe
+powershell
